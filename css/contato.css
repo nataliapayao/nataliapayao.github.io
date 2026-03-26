@@ -1,0 +1,53 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial;
+    background: #f8cce7;
+}
+
+.menu {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    background: #aa2d61;
+    padding: 15px;
+}
+
+.menu a {
+    color: white;
+    text-decoration: none;
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 40px;
+}
+
+/* FORMULÁRIO */
+.form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    width: 300px;
+    margin-top: 20px;
+}
+
+.form input,
+.form textarea {
+    padding: 10px;
+    border: 1px solid #ccc;
+}
+
+.form button {
+    padding: 10px;
+    background: #222;
+    color: white;
+    border: none;
+    cursor: pointer;
+}

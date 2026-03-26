@@ -1,0 +1,50 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* BODY */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f8cce7;
+}
+
+/* MENU (FLEXBOX) */
+.menu {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    background-color: #aa2d61;;
+    padding: 10px;
+}
+
+.menu a {
+    color: white;
+    text-decoration: none;
+}
+
+/* CONTEÚDO PRINCIPAL (FLEXBOX) */
+.container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 30px;
+    text-align: center;
+}
+
+/* FOTO */
+.foto {
+    width: 150px;
+    border-radius: 50%;
+    margin-bottom: 15px;
+}
+
+/* TEXTO */
+h1 {
+    margin-bottom: 10px;
+}
+
+p {
+    max-width: 500px;
+}
